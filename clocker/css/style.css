@@ -1,0 +1,307 @@
+
+
+
+.comments{}
+.comment{margin-top: 10px; width: 700px; overflow: hidden;}
+.comment-photo{float: left; border: 2px solid white; display: block; margin: 0;
+	-webkit-box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.4);
+	-moz-box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.4);
+	box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.4);}
+.comment-text{float: left; width: 645px; margin-left: 20px; }
+.comment-controls{}
+.comment-controls p{font-size: 12px; line-height: 18px; }
+	.comment-author{color: #444;}
+	.comment-date{color: #444;}
+	.comment-write-reply a{color: #1fb4dd; cursor: pointer;}
+	.comment-write-reply a:hover{color: #ff7378;}
+.comment-content{margin-top: 15px;}
+
+/*Reply for a comment*/
+.comment-reply{width: 645px; margin-left: 55px; overflow: hidden;}
+	.comment-reply .comment-text{width: 590px;}
+	
+.comment-separator{width: 700px; margin: 20px 0; border-bottom: 1px solid #efefef; overflow: hidden;}	
+.comment-reply-separator{ width: 628px; height: 20px; margin: 20px 0 20px 72px; border-left: 1px solid #efefef; overflow: hidden;}
+
+/*Comment form*/
+form.leave-a-comment {}
+input.nick, input.e-mail, input.website, textarea.write-comment{
+	width: 340px;
+	height: 30px; 
+	background: #ededed; 
+	border: none; 
+	outline: none; 
+	margin:10px 0; 
+	color: #888; 
+	font-size: 12px; 
+	line-height: 30px; 
+	padding-left: 10px;
+}
+textarea.write-comment{width: 690px; height: 120px; min-width: 690px; max-width: 690px; line-height: 18px; padding-top: 8px;}
+label{height: 30px; line-height: 30px; margin-left: 10px; cursor: default;}
+input.nick:focus, input.e-mail:focus, input.website:focus, textarea.write-comment:focus{color: #f1f1f1;	background: #444;}
+
+.comment-btn{
+	color: #fff;
+	font-size: 12px;
+	float: right;
+	background: url(../img/black-btn-sprite.png);
+	background-repeat: no-repeat;
+	width: 88px;
+/* Developed by Anunzio International */
+	height: 37px;
+	border: none;
+	margin-right: -5px;
+	overflow: hidden;
+	}	
+	.comment-btn:hover{background: url(../img/black-btn-sprite.png) -90px;}
+	.comment-btn:active{background: url(../img/black-btn-sprite.png) 88px;}
+
+
+/*
+10. Sidebar
+*/
+aside p{margin-bottom: 30px;}/*Separate between sidebar widgets is 30px*/
+aside a{}
+
+/*Search */
+.search{width: 210px; height: 30px; background: #ededed; border: none; outline: none; margin-bottom: 30px;
+		color: #888; font-size: 12px; line-height: 30px; padding-left: 10px;}
+.search:focus{color: #f1f1f1; background: #444;}
+
+
+/*Categories*/
+.aside-categories{list-style: none; margin: 0px 0px 20px 0px; padding: 0;}
+.aside-categories li{padding-bottom: 10px;}
+.aside-categories li a {color: #1fb4dd; cursor: pointer; }
+.aside-categories li a:hover {color: #ff7378;}
+
+/*Credits*/
+.credits{list-style: none; margin: 0px 0px 20px 0px; padding: 0; }
+.credits li{color: #1fb4dd; padding-bottom: 10px;}
+.credits li a {color: #1fb4dd;  cursor: pointer;}
+.credits li a:hover {color: #ff7378;}
+
+/*Ads*/
+.ads{margin-bottom: 30px;}
+
+/*
+11. Archives
+*/
+.archives-wrapper{}
+
+.archives{ margin: 20px 0 0 0;}
+.archives-list li {color: #222; line-height: 25px;}
+.archives-list li a {color: #1fb4dd;}
+.archives-list li a:hover {color: #ff7378;}
+
+/*
+12. About me
+*/
+.about-me-photo{float: left; border: 2px solid white; display: block; margin: 3px 15px 3px 0;
+/* Developed by Anunzio International */
+	-webkit-box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.4);
+	-moz-box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.4);
+	box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.4);}
+
+path{cursor: pointer;}
+.get {display:none; float: left;}
+#diagram {margin: 0; float:left; width:460px; height:375px;}
+
+/*
+13. Contact
+*/
+#contactform #form_name, #contactform #form_email, #contactform #form_subject, #contactform textarea{
+	width: 220px;
+	height: 30px; 
+	background: #ededed; 
+	border: none; 
+	outline: none; 
+	margin:10px 0; 
+	color: #888; 
+	font-size: 12px; 
+	line-height: 30px; 
+	padding-left: 10px;
+}
+#contactform #form_name:focus, #contactform #form_email:focus, #contactform #form_subject:focus, #contactform textarea:focus {color: #f1f1f1; background: #444;}
+#contactform textarea {width: 688px; min-width: 448px; max-width: 688px; height: 120px; line-height: 18px; padding-top: 8px;}
+#contactform label{height: 30px; line-height: 30px; margin-left: 10px; cursor: default;}
+
+.contact-btn{
+	color: #fff;
+	font-size: 12px;
+	float: right;
+	background: url(../img/black-btn-sprite.png);
+	background-repeat: no-repeat;
+	width: 88px;
+	height: 37px;
+	border: none;
+	margin-right: -4px;
+	overflow: hidden;
+	}	
+	.contact-btn:hover{background: url(../img/black-btn-sprite.png) -90px;}
+	.contact-btn:active{background: url(../img/black-btn-sprite.png) 88px;}
+
+ul.head-office{list-style: none; margin: 0;}
+ul.head-office li{margin-bottom: 10px;}
+
+
+
+/*
+14. Footer styling
+*/
+/* Developed by Anunzio International */
+#footer-wrapper{
+	background-image: url(../img/footer-bg.png); 
+	width: 100%;
+	padding: 30px 0 30px 0;
+	overflow: hidden;
+	}
+	
+footer, footer p {font-size: 12px;}
+
+	
+/*Twitter*/
+.tweet{line-height: 22px; margin-bottom: 20px;}
+.tweet, .query {}
+.tweet .tweet_list{list-style: none; margin: 0; }
+.tweet_first {margin: 0 0 10px 0;}
+.tweet_time {display: none;}
+
+
+/*Dribbble*/
+dribbble-footer{}
+ul.teaser-list{list-style: none; margin: 5px 0 0 0; position: relative;}
+li.dribbble-item{float: left; margin-right: 14px; margin-bottom: 20px;}
+li.dribbble-item:nth-child(4n+4){ margin-right: 0;}
+img.dribbble-shot{width: 60px; height: 45px; border: 2px solid white; display: block; margin: 0;
+	-webkit-box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.4);
+	-moz-box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.4);
+	box-shadow: 0px 0px 1px 0px rgba(0, 0, 0, 0.4);	
+}
+
+/*Subscribe*/	
+#subscribe-form{}
+	#subscribe-form #email{
+		background: #d8d8d8;
+		border: none;
+		outline: none;
+		height: 30px;
+		color: #888;
+		font-size: 12px;
+		line-height: 30px;
+		width: 280px;
+		padding-left: 10px;
+		padding-right: 10px;
+		margin: 10px 0 10px 0;
+		}
+	#subscribe-form #email:focus{
+	color: #f1f1f1;
+	background: #444;
+	}
+	#subscribe-form #footer-btn{
+	color: #fff;
+/* Developed by Anunzio International */
+	font-size: 12px;
+	float: right;
+	background: url(../img/black-btn-sprite.png);
+	background-repeat: no-repeat;
+	width: 88px;
+	height: 37px;
+	border: none;	
+	margin-right: -4px;
+	}	
+	#subscribe-form #footer-btn:hover{background: url(../img/black-btn-sprite.png) -90px;}
+	#subscribe-form #footer-btn:active{background: url(../img/black-btn-sprite.png) 88px;}
+	
+#copyrights-footer{
+	color: #999999;
+	font-size: 10px;
+	line-height: 50px;
+	}
+
+
+
+
+
+
+
+/**
+ * Non-semantic helper classes: please define your styles before this section.
+ */
+
+/* For image replacement */
+.ir { display: block; text-indent: -999em; overflow: hidden; background-repeat: no-repeat; text-align: left; direction: ltr; }
+
+/* Hide for both screenreaders and browsers:
+   css-discuss.incutio.com/wiki/Screenreader_Visibility */
+.hidden { display: none; visibility: hidden; }
+.hide {display: none;}
+
+/* Hide only visually, but have it available for screenreaders: by Jon Neal.
+  www.webaim.org/techniques/css/invisiblecontent/  &  j.mp/visuallyhidden */
+.visuallyhidden { border: 0; clip: rect(0 0 0 0); height: 1px; margin: -1px; overflow: hidden; padding: 0; position: absolute; width: 1px; }
+/* Extends the .visuallyhidden class to allow the element to be focusable when navigated to via the keyboard: drupal.org/node/897638 */
+.visuallyhidden.focusable:active,
+.visuallyhidden.focusable:focus { clip: auto; height: auto; margin: 0; overflow: visible; position: static; width: auto; }
+
+/* Hide visually and from screenreaders, but maintain layout */
+.invisible { visibility: hidden; }
+
+/* The Magnificent Clearfix: Updated to prevent margin-collapsing on child elements.
+   j.mp/bestclearfix */
+.clearfix:before, .clearfix:after { content: "\0020"; display: block; height: 0; overflow: hidden; }
+.clearfix:after { clear: both; }
+/* Developed by Anunzio International */
+/* Fix clearfix: blueprintcss.lighthouseapp.com/projects/15318/tickets/5-extra-margin-padding-bottom-of-page */
+.clearfix { zoom: 1; }
+
+
+
+/**
+ * Media queries for responsive design.
+ *
+ * These follow after primary styles so they will successfully override.
+ */
+
+@media all and (orientation:portrait) {
+  /* Style adjustments for portrait mode goes here */
+
+}
+
+@media all and (orientation:landscape) {
+  /* Style adjustments for landscape mode goes here */
+
+}
+
+/* Grade-A Mobile Browsers (Opera Mobile, Mobile Safari, Android Chrome)
+   consider this: www.cloudfour.com/css-media-query-for-mobile-is-fools-gold/ */
+@media screen and (max-device-width: 480px) {
+
+
+  /* Uncomment if you don't want iOS and WinMobile to mobile-optimize the text for you: j.mp/textsizeadjust */
+  /* html { -webkit-text-size-adjust:none; -ms-text-size-adjust:none; } */
+}
+
+
+/**
+ * Print styles.
+ *
+ * Inlined to avoid required HTTP connection: www.phpied.com/delay-loading-your-print-css/
+ */
+@media print {
+  * { background: transparent !important; color: black !important; text-shadow: none !important; filter:none !important;
+  -ms-filter: none !important; } /* Black prints faster: sanbeiji.com/archives/953 */
+  a, a:visited { color: #444 !important; text-decoration: underline; }
+  a[href]:after { content: " (" attr(href) ")"; }
+  abbr[title]:after { content: " (" attr(title) ")"; }
+  .ir a:after, a[href^="javascript:"]:after, a[href^="#"]:after { content: ""; }  /* Don't show links for images, or javascript/internal links */
+  pre, blockquote { border: 1px solid #999; page-break-inside: avoid; }
+  thead { display: table-header-group; } /* css-discuss.incutio.com/wiki/Printing_Tables */
+  tr, img { page-break-inside: avoid; }
+  @page { margin: 0.5cm; }
+  p, h2, h3 { orphans: 3; widows: 3; }
+  h2, h3{ page-break-after: avoid; }
+}
+/* Developed by Anunzio International */
+
